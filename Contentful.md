@@ -9,3 +9,4 @@ There was an error in your GraphQL query:
 Cannot query field "author" on type "ContentfulLearningArticlePage".
 ```
 
+* When a new piece of content is still unpublished (in draft status), it's possible to not have all required fields filled out. However, since for our demo sites we are pulling the unpublished preview content this can break things in the code where we are relying on a required field to be populated. 
